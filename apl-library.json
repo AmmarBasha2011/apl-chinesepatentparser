@@ -1,0 +1,20 @@
+{
+  "name": "chinesepatentparser",
+  "package": "ChinesePatentParser",
+  "version": "1.0.0",
+  "title": "مكتبة chinesepatentparser للغة APL",
+  "description": "مكتبة chinesepatentparser للغة APL. كلمات عربية للغة APL تلف حزمة ChinesePatentParser.",
+  "entry": "chinesepatentparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ChinesePatentParser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chinesepatentparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chinesepatentparser"
+}
